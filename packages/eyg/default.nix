@@ -11,20 +11,20 @@ let
   # Plain executable files (not tarballs); Linux builds are dynamic glibc.
   sources = {
     x86_64-linux = {
-      url = "https://github.com/CrowdHailer/eyg-lang/releases/download/gleam_cli-v0.0.2/eyg-linux-x64";
-      hash = "sha256-gSjCXY1CSmgFG1XV4/dr4Xpz4CoXwqkcNpylPaPKeOI=";
+      url = "https://github.com/CrowdHailer/eyg-lang/releases/download/gleam_cli-v0.0.3/eyg-linux-x64";
+      hash = "sha256-aqyd/TXubN3oib1KllTbN8YVLa+6l8O3FBjHwLuQ/H8=";
     };
     aarch64-linux = {
-      url = "https://github.com/CrowdHailer/eyg-lang/releases/download/gleam_cli-v0.0.2/eyg-linux-arm64";
-      hash = "sha256-rLgjnG92nhzfUAhuW2k/9M2sgMl2ytUxgWzC3icMyZg=";
+      url = "https://github.com/CrowdHailer/eyg-lang/releases/download/gleam_cli-v0.0.3/eyg-linux-arm64";
+      hash = "sha256-wLz5JYQvo0Ns7Dg5XG4c3DLhyYN4IFumZNDvmQoX6Xc=";
     };
     x86_64-darwin = {
-      url = "https://github.com/CrowdHailer/eyg-lang/releases/download/gleam_cli-v0.0.2/eyg-macos-x64";
-      hash = "sha256-aYhTB+Z+WrwwwuLh7PwHd8H1EESsS0hAF5Sts1d0hNQ=";
+      url = "https://github.com/CrowdHailer/eyg-lang/releases/download/gleam_cli-v0.0.3/eyg-macos-x64";
+      hash = "sha256-JYoL+d0Se/AVNON5ipSHcswuHl8kzvE0HMz68RV0ddU=";
     };
     aarch64-darwin = {
-      url = "https://github.com/CrowdHailer/eyg-lang/releases/download/gleam_cli-v0.0.2/eyg-macos-arm64";
-      hash = "sha256-zbwBhw1kS1DtXRxyD7WMmt9k7jf4HPxHBNKcKG1EsHE=";
+      url = "https://github.com/CrowdHailer/eyg-lang/releases/download/gleam_cli-v0.0.3/eyg-macos-arm64";
+      hash = "sha256-rVoRhuxisx9CcZ8llwsd9oHJZM1l63syHyR3c4oTjFw=";
     };
   };
 
@@ -35,7 +35,7 @@ in
 stdenv.mkDerivation (finalAttrs: {
   pname = "eyg";
   # Release tags are gleam_cli-vX.Y.Z (not the binary's self-reported version).
-  version = "0.0.2";
+  version = "0.0.3";
 
   src = fetchurl {
     inherit (srcAttrs) url hash;

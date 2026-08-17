@@ -77,55 +77,55 @@ let
 
   fmt = mkCli {
     pname = "rsvelte-fmt";
-    version = "0.7.6";
+    version = "0.7.11";
     srcBin = "rsvelte-fmt";
     sources = {
       x86_64-linux = {
-        url = "https://registry.npmjs.org/@rsvelte/fmt-linux-x64-gnu/-/fmt-linux-x64-gnu-0.7.6.tgz";
-        hash = "sha256-ednlCLowE9pE2UFdcH91PlOhG1ttRVR85yuPLKTDhDk=";
+        url = "https://registry.npmjs.org/@rsvelte/fmt-linux-x64-gnu/-/fmt-linux-x64-gnu-0.7.11.tgz";
+        hash = "sha256-Xp1ytT0vT0sbPXhAEmJTQz/7rNQjIE3Nm8Y4HYatomk=";
       };
       aarch64-linux = {
-        url = "https://registry.npmjs.org/@rsvelte/fmt-linux-arm64-gnu/-/fmt-linux-arm64-gnu-0.7.6.tgz";
-        hash = "sha256-Vz+lBYjQ5UnrjAzgJRIiAkA2nvAaEaNaVPvQxPHpSjE=";
+        url = "https://registry.npmjs.org/@rsvelte/fmt-linux-arm64-gnu/-/fmt-linux-arm64-gnu-0.7.11.tgz";
+        hash = "sha256-og0ojMFxG5qvua8MKySW5bj4U7PjIsbUoVHmPROZRmo=";
       };
       x86_64-darwin = {
-        url = "https://registry.npmjs.org/@rsvelte/fmt-darwin-x64/-/fmt-darwin-x64-0.7.6.tgz";
-        hash = "sha256-0XG7zsCAHsHRE30+DVukcQIwNhFkpAuV7H6AgWfR41Q=";
+        url = "https://registry.npmjs.org/@rsvelte/fmt-darwin-x64/-/fmt-darwin-x64-0.7.11.tgz";
+        hash = "sha256-KxrTUgCQHPUMX/qx1pI3EYjk8vPBkROWUw7EhnVYQEw=";
       };
       aarch64-darwin = {
-        url = "https://registry.npmjs.org/@rsvelte/fmt-darwin-arm64/-/fmt-darwin-arm64-0.7.6.tgz";
-        hash = "sha256-yHB04WrgnHCuramVgFGVMdnZD+Mlm5kzaVv0X0oGx9s=";
+        url = "https://registry.npmjs.org/@rsvelte/fmt-darwin-arm64/-/fmt-darwin-arm64-0.7.11.tgz";
+        hash = "sha256-ioBHvSVnBE+Kk/7O20AcPPKc8Z5eqx+IPYaWUmLbPW0=";
       };
     };
   };
 
   lint = mkCli {
     pname = "rsvelte-lint";
-    version = "0.10.3";
+    version = "0.10.15";
     srcBin = "rsvelte-lint";
     sources = {
       x86_64-linux = {
-        url = "https://registry.npmjs.org/@rsvelte/lint-linux-x64-gnu/-/lint-linux-x64-gnu-0.10.3.tgz";
-        hash = "sha256-Y6A5drhkmuxMvRkiedriajTJFuK7hrnTd3x202tVaxw=";
+        url = "https://registry.npmjs.org/@rsvelte/lint-linux-x64-gnu/-/lint-linux-x64-gnu-0.10.15.tgz";
+        hash = "sha256-A9RddTC7DFiDSftpM72zFW+IMydYyPOHwkwHyaNNk1A=";
       };
       aarch64-linux = {
-        url = "https://registry.npmjs.org/@rsvelte/lint-linux-arm64-gnu/-/lint-linux-arm64-gnu-0.10.3.tgz";
-        hash = "sha256-HTRng7nhRUbISi1VEvKttzaCNyU7GUXGvN7gtg0y5Fg=";
+        url = "https://registry.npmjs.org/@rsvelte/lint-linux-arm64-gnu/-/lint-linux-arm64-gnu-0.10.15.tgz";
+        hash = "sha256-A1tDtkCYYuE5jKxXhSxGL/Mz5sionJKTepWVb/Z1rs4=";
       };
       x86_64-darwin = {
-        url = "https://registry.npmjs.org/@rsvelte/lint-darwin-x64/-/lint-darwin-x64-0.10.3.tgz";
-        hash = "sha256-hLQ5PhSb8Tei9RUpNDO7qt2l5qQZ3CLUZOPbBh3v99w=";
+        url = "https://registry.npmjs.org/@rsvelte/lint-darwin-x64/-/lint-darwin-x64-0.10.15.tgz";
+        hash = "sha256-A8exOOAGIj45iZqiazqGMsdKThpbbMxLQ9VB2O4Dh3c=";
       };
       aarch64-darwin = {
-        url = "https://registry.npmjs.org/@rsvelte/lint-darwin-arm64/-/lint-darwin-arm64-0.10.3.tgz";
-        hash = "sha256-bJuW8TFFDbpeamET+zkbxj5pkqfSCv63iXa8l6r4XLA=";
+        url = "https://registry.npmjs.org/@rsvelte/lint-darwin-arm64/-/lint-darwin-arm64-0.10.15.tgz";
+        hash = "sha256-j6DP9tAYeOf/DVLN04rcGhsTN+EjNiLjz8zwXfaz9QE=";
       };
     };
   };
 
   check = mkCli {
     pname = "rsvelte-check";
-    version = "0.5.9";
+    version = "0.5.18";
     # Upstream binary filename is `svelte-check`; install as `rsvelte-check`
     # to match the npm bin name and avoid colliding with JS svelte-check.
     srcBin = "svelte-check";
@@ -135,20 +135,20 @@ let
     '';
     sources = {
       x86_64-linux = {
-        url = "https://registry.npmjs.org/@rsvelte/svelte-check-linux-x64-gnu/-/svelte-check-linux-x64-gnu-0.5.9.tgz";
-        hash = "sha256-ZCCmrygYSYt/6JCzeyskOuV8AWQ/7ezDO7W5UV1x5k0=";
+        url = "https://registry.npmjs.org/@rsvelte/svelte-check-linux-x64-gnu/-/svelte-check-linux-x64-gnu-0.5.18.tgz";
+        hash = "sha256-/16Wzun77+jeJIDm84yyxRkrhuqMFwa6uu+Wbv49eFA=";
       };
       aarch64-linux = {
-        url = "https://registry.npmjs.org/@rsvelte/svelte-check-linux-arm64-gnu/-/svelte-check-linux-arm64-gnu-0.5.9.tgz";
-        hash = "sha256-oWrUgtpE3iuf5jB+bEQq95M4iS8ItnrL2/8K1Pr8U4k=";
+        url = "https://registry.npmjs.org/@rsvelte/svelte-check-linux-arm64-gnu/-/svelte-check-linux-arm64-gnu-0.5.18.tgz";
+        hash = "sha256-5/fg69u8BImxeiiVBl2KXCr4t8yaUVYaJHYTFTNM8Ms=";
       };
       x86_64-darwin = {
-        url = "https://registry.npmjs.org/@rsvelte/svelte-check-darwin-x64/-/svelte-check-darwin-x64-0.5.9.tgz";
-        hash = "sha256-tqfHnnqVmGveQx8J08z0BHDR4Bx3e3L3JmxFUJSvhw0=";
+        url = "https://registry.npmjs.org/@rsvelte/svelte-check-darwin-x64/-/svelte-check-darwin-x64-0.5.18.tgz";
+        hash = "sha256-v8amLSqsJYwdMF3dOnP76/u1aoIapLWR+U4HwmZNRmg=";
       };
       aarch64-darwin = {
-        url = "https://registry.npmjs.org/@rsvelte/svelte-check-darwin-arm64/-/svelte-check-darwin-arm64-0.5.9.tgz";
-        hash = "sha256-AjSoLl+bz9cb+BjVPfAdsiAAeTuPGR7FtVqg8H3mKiI=";
+        url = "https://registry.npmjs.org/@rsvelte/svelte-check-darwin-arm64/-/svelte-check-darwin-arm64-0.5.18.tgz";
+        hash = "sha256-T3ThP3XCjvctT5kE2YCT+keDiIqq/UccWBvtGD4hvGE=";
       };
     };
   };

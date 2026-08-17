@@ -13,16 +13,16 @@ let
   # Platforms match the official release matrix (no darwin-x86_64).
   sources = {
     x86_64-linux = {
-      url = "https://github.com/denoland/celld/releases/download/v0.1.0/celld-x86_64-unknown-linux-gnu.gz";
-      hash = "sha256-E5NUwoYY/mSIZFmPXN9prpGhdrMrkEGKgT4Cboa+mnw=";
+      url = "https://github.com/denoland/celld/releases/download/v0.2.1/celld-x86_64-unknown-linux-gnu.gz";
+      hash = "sha256-/0D6rpFfvBqnQobbw3+seWrYadFl8NxYnZfF6JW5m3s=";
     };
     aarch64-linux = {
-      url = "https://github.com/denoland/celld/releases/download/v0.1.0/celld-aarch64-unknown-linux-gnu.gz";
-      hash = "sha256-JW0lJ1roU3HAGpp/XcVTvkGu3Zx5tla/a3FURm8AMYI=";
+      url = "https://github.com/denoland/celld/releases/download/v0.2.1/celld-aarch64-unknown-linux-gnu.gz";
+      hash = "sha256-YiENescj3gLY5LHvhFzv6QlTyGeeeGXa0iPZt65yEiQ=";
     };
     aarch64-darwin = {
-      url = "https://github.com/denoland/celld/releases/download/v0.1.0/celld-aarch64-apple-darwin.gz";
-      hash = "sha256-AIZdbb/jPDZDOUCE0Vgx42PcoXtBK0bh+WXFkfT12N4=";
+      url = "https://github.com/denoland/celld/releases/download/v0.2.1/celld-aarch64-apple-darwin.gz";
+      hash = "sha256-cQ162HBTNzHm8Td3kjVtQOuS+9YpSaiHrBryBUicaqk=";
     };
   };
 
@@ -32,7 +32,7 @@ let
 in
 stdenv.mkDerivation (finalAttrs: {
   pname = "celld";
-  version = "0.1.0";
+  version = "0.2.1";
 
   src = fetchurl {
     inherit (srcAttrs) url hash;

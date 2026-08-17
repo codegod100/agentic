@@ -11,15 +11,15 @@ let
   sources = {
     x86_64-linux = {
       url = "https://boxd.sh/downloads/cli/boxd-linux-amd64";
-      hash = "sha256-5v/eSZ5a1dnmnlalKQeEBn8KOP1kyUhuv+6h/X/xxSY=";
+      hash = "sha256-pc0GyAnZmRz8du+Vtm6bF1H39YzXUF2gNA8pBfrHVZA=";
     };
     aarch64-linux = {
       url = "https://boxd.sh/downloads/cli/boxd-linux-arm64";
-      hash = "sha256-xmyOyh9FVkFoxSenZeIT7dj6RKYEDVazEp7BcOv5boc=";
+      hash = "sha256-xR1opoSNi9qL9yOlUY77xbv9TVx39Dbz9b37K9odoX4=";
     };
     aarch64-darwin = {
       url = "https://boxd.sh/downloads/cli/boxd-darwin-arm64";
-      hash = "sha256-S+dYGGkTOHMvyfYlIICrXO5k3s6Q5DrKRODZmeRC/gs=";
+      hash = "sha256-h08c3r0GESZeSp3A9ak0TyMul3zLySLo+hv6Ab20a+s=";
     };
   };
 
@@ -28,7 +28,7 @@ let
 in
 stdenv.mkDerivation (finalAttrs: {
   pname = "boxd";
-  version = "0.2.3";
+  version = "0.2.8";
 
   src = fetchurl {
     inherit (srcAttrs) url hash;
