@@ -10,20 +10,20 @@ let
   # Asset names: whetuu-v{version}-{target}.tar.gz — each archive is a single `whetuu`.
   sources = {
     x86_64-linux = {
-      url = "https://github.com/yamafaktory/whetuu/releases/download/v0.1.10/whetuu-v0.1.10-x86_64-linux-musl.tar.gz";
-      hash = "sha256-AjffM5kwAqni4UF57hm5krlv1LRjnex1KneNfO8QrUo=";
+      url = "https://github.com/yamafaktory/whetuu/releases/download/v0.1.12/whetuu-v0.1.12-x86_64-linux-musl.tar.gz";
+      hash = "sha256-J9+u7QB6zOR/WPDJKvDd+NWUuk3qKz2kMUZ73DarC4o=";
     };
     aarch64-linux = {
-      url = "https://github.com/yamafaktory/whetuu/releases/download/v0.1.10/whetuu-v0.1.10-aarch64-linux-musl.tar.gz";
-      hash = "sha256-zZKD0Xn03bpxsQ7W2twKTuolOxxQs8+9ijIVYnfdybA=";
+      url = "https://github.com/yamafaktory/whetuu/releases/download/v0.1.12/whetuu-v0.1.12-aarch64-linux-musl.tar.gz";
+      hash = "sha256-UcT7RpqysHYCt32soNzwuUUWTZToVHFyx7NPhcsAIJ4=";
     };
     x86_64-darwin = {
-      url = "https://github.com/yamafaktory/whetuu/releases/download/v0.1.10/whetuu-v0.1.10-x86_64-macos.tar.gz";
-      hash = "sha256-YKjtOrq7pTNfVQoondgnn1fzhMT4iXCZrAigqYEMvsM=";
+      url = "https://github.com/yamafaktory/whetuu/releases/download/v0.1.12/whetuu-v0.1.12-x86_64-macos.tar.gz";
+      hash = "sha256-n3rQaY0j3bky1oKa0DWu/j1poFFzrhfYLxRpnJE75SY=";
     };
     aarch64-darwin = {
-      url = "https://github.com/yamafaktory/whetuu/releases/download/v0.1.10/whetuu-v0.1.10-aarch64-macos.tar.gz";
-      hash = "sha256-LesgX9KH09nRsu/uvPrQav/t4buXoEEsQY6DZncpH6c=";
+      url = "https://github.com/yamafaktory/whetuu/releases/download/v0.1.12/whetuu-v0.1.12-aarch64-macos.tar.gz";
+      hash = "sha256-3Uy2s7Dn6XieADD2VbK2Lrjy3hxfvKao4dLECVxKTNo=";
     };
   };
 
@@ -33,7 +33,7 @@ let
 in
 stdenv.mkDerivation (finalAttrs: {
   pname = "whetuu";
-  version = "0.1.10";
+  version = "0.1.12";
 
   src = fetchurl {
     inherit (srcAttrs) url hash;

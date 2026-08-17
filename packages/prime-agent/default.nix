@@ -80,13 +80,13 @@ let
 in
 buildNpmPackage.override { nodejs = nodejs_22; } (finalAttrs: {
   pname = "prime-agent";
-  version = "0.7.0";
+  version = "0.7.2";
 
   # Official prebuilt npm pack from GitHub Releases (includes dist/ + Python runtime).
   # Sibling workspace packages are pulled in as upstream R2 CDN URL deps.
   src = fetchurl {
     url = "https://github.com/PrimeIntellect-ai/prime-agent/releases/download/v${finalAttrs.version}/prime-agent-${finalAttrs.version}.tgz";
-    hash = "sha256-iLZXhRjHLNUaglvIDyjg/vmmTGfeSn1v16/Xyhs02gs=";
+    hash = "sha256-vFRx8qYm1ye4ikXrdF//k7EMVUo8T8WRLyXYxkuYf14=";
   };
 
   # npm pack layout
@@ -99,7 +99,7 @@ buildNpmPackage.override { nodejs = nodejs_22; } (finalAttrs: {
     cp ${./package-lock.json} package-lock.json
   '';
 
-  npmDepsHash = "sha256-hs/Fe8GrR1DOncpN0C0Z5ruDC8kDYICMH/dCAV84ylA=";
+  npmDepsHash = "sha256-ugHe18fQUuG/XkBUzRyjVbPtrM6GAMVYWOnX5+Xxl6A=";
 
   # npm needs a writable cache when installing URL/GitHub tarball deps.
   makeCacheWritable = true;

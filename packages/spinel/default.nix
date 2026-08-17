@@ -27,13 +27,13 @@ in
 stdenv.mkDerivation (finalAttrs: {
   pname = "spinel";
   # No upstream tags yet — date-stamped unstable version of a pinned commit.
-  version = "0-unstable-2026-08-01";
+  version = "0-unstable-2026-08-17";
 
   src = fetchFromGitHub {
     owner = "matz";
     repo = "spinel";
-    rev = "53feb9dfbba276b2479c4a1ab2608b54a05e0b18";
-    hash = "sha256-pZAtd4bnFWy5xJ6CsKFg76SlCT/wnlBp84Hw5WE9Zuk=";
+    rev = "fae5337e8aee01b47fc1c0e7c2c146d47b0a58a7";
+    hash = "sha256-qytr0/r4UO31mEqZM/lrELP6J3SY6vnmxScx/Ie+LUI=";
   };
 
   nativeBuildInputs = [ makeWrapper ];
